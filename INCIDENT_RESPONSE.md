@@ -48,7 +48,6 @@ hopefully provide some structure when things do get stressful.
 
 ## Communication
 
-* Disclose vulnerabilities to our enterprise partners through Tidelift
 * Create an issue or pull request with
     * the summary of the incident
     * the fix (if any)
